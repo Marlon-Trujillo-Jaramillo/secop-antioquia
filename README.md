@@ -65,7 +65,7 @@ uv run jupyter nbconvert --to notebook --execute --inplace analisis.ipynb
 uv run pytest && uv run ruff check
 ```
 
-`datos/` no se publica. El conjunto original cambia a diario, así que una descarga nueva puede dar cifras algo
+De `datos/` solo se publica el manifiesto. El conjunto original cambia a diario, así que una descarga nueva puede dar cifras algo
 distintas. `datos/crudos/manifiesto.json` guarda la fecha, las filas y el SHA-256 de cada mes.
 
 | Archivo | Contenido |
@@ -119,7 +119,7 @@ Los registros dudosos se marcan y cada consulta declara cuáles excluye.
 ## Fuentes y datos personales
 
 - [SECOP II – Contratos Electrónicos](https://www.datos.gov.co/d/jbjy-vk9h), Colombia Compra Eficiente, licencia
-  CC BY-SA 4.0. Los datos derivados se comparten con la misma licencia.
+  CC BY-SA 4.0. Los datos derivados se comparten con la misma licencia; el código, con [MIT](LICENSE).
 - [Ley 996 de 2005](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=18232), artículo 33, y
   [guía de Colombia Compra Eficiente][abc] sobre su duración y excepciones.
 - Fechas electorales: [informe final de la misión de observación de la Unión Europea][ue].

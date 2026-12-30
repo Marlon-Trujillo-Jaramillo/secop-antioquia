@@ -1,4 +1,7 @@
-datos/
+datos/*
+!datos/crudos/
+datos/crudos/*
+!datos/crudos/manifiesto.json
 .venv/
 __pycache__/
 .pytest_cache/
